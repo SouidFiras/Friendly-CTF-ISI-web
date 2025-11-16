@@ -1,0 +1,4 @@
+# robots.txt - hint , bara chouf fl /files
+User-agent: *
+#fuzzi
+# Not everything wants to be indexed.

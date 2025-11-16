@@ -1,0 +1,45 @@
+/* assets/styles.css - minimal, clean, no flashing or hints */
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#0f172a,#071029);
+  color:#e6eef8;
+  margin:0;
+  padding:40px 16px;
+}
+.container{
+  max-width:860px;
+  margin:0 auto;
+}
+header h1{
+  font-size:2.4rem;
+  margin:0 0 6px 0;
+  letter-spacing: -0.02em;
+}
+.tagline{
+  margin:0 0 18px 0;
+  opacity:0.85;
+}
+.card{
+  background: rgba(255,255,255,0.03);
+  padding:22px;
+  border-radius:12px;
+  box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+}
+.image-placeholder{
+  margin-top:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:180px;
+  border-radius:8px;
+  background: rgba(255,255,255,0.02);
+  color:#9fb5d9;
+  font-weight:600;
+}
+footer{
+  margin-top:18px;
+  color:#9fb5d9;
+  opacity:0.8;
+  font-size:0.9rem;
+}

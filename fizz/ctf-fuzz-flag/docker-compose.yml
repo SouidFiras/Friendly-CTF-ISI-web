@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  web:
+    build: .
+    ports:
+      - "5023:80"
+    restart: unless-stopped
+    # optional: bind mount if you want to edit files without rebuilding
+    # volumes:
+    #   - ./:/var/www/html

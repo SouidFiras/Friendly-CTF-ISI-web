@@ -1,0 +1,5 @@
+# .htaccess - prevents directory listing and denies access to .env-like files
+Options -Indexes
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

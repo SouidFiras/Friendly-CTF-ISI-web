@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  web:
+    build: .
+    ports:
+      - "5020:80"          # Visit http://localhost:8080
+    environment:
+      # Replace this with the real flag when deploying to the CTF server
+      CTF_FLAG: "Securinets{B0yc0t_s4bl1t0}"
+    restart: unless-stopped

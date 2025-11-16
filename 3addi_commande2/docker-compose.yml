@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  web:
+    build: .
+    container_name: menacing_ctf2
+    ports:
+      - "5001:80"
+    restart: unless-stopped
+    # Keep it simple; no host volume mounting so sandbox is container-local
+    # (you can add volumes for development if you want)
+
